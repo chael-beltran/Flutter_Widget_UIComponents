@@ -1,0 +1,3 @@
+I added a close X button on the top-right of the dialog box and when the user click it, it ask for confirmation before closing so they don’t accidentally dismiss it.
+I also changed the single “okay” button into two options — Yes and No — and centered them, plus I added a small SnackBar message to show what they picked.
+Compared to the original, the modified version feels more interactive and user-friendly because it gives clear choices and feedback instead of just one plain button.
